@@ -111,7 +111,7 @@ const Auth = () => {
 
       toast({
         title: "Welcome back",
-        description: "Successfully signed in to Carebox",
+        description: "Successfully signed in to Careboks",
       });
     } catch (error: any) {
       toast({

@@ -155,14 +155,14 @@ const Landing = () => {
         </div>
       </section>
 
-      {/* The Carebox Approach */}
+      {/* The Careboks Approach */}
       <section className="py-16 px-6 bg-muted/30">
         <div className="container mx-auto max-w-6xl">
           <h3 className="text-3xl font-bold text-center text-foreground mb-4">
             Turning Clinical Expertise Into Patient-Ready Understanding
           </h3>
           <p className="text-center text-muted-foreground mb-12 max-w-3xl mx-auto">
-            Carebox restructures medical information into concise, clear "Care Boxes" — tailored to the patient's level of understanding and needs.
+            Careboks restructures medical information into concise, clear "Care Boxes" — tailored to the patient's level of understanding and needs.
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             <Card>
@@ -202,11 +202,11 @@ const Landing = () => {
         </div>
       </section>
 
-      {/* Where Carebox Fits */}
+      {/* Where Careboks Fits */}
       <section className="py-16 px-6">
         <div className="container mx-auto max-w-5xl">
           <h3 className="text-3xl font-bold text-center text-foreground mb-12">
-            Where Carebox Fits in the Journey
+            Where Careboks Fits in the Journey
           </h3>
           <div className="space-y-4 mb-8">
             {[
@@ -226,7 +226,7 @@ const Landing = () => {
             ))}
           </div>
           <p className="text-center text-lg font-medium text-foreground">
-            Carebox supports communication anywhere patients need clarity.
+            Careboks supports communication anywhere patients need clarity.
           </p>
         </div>
       </section>
@@ -240,7 +240,7 @@ const Landing = () => {
             {[
               "Clinician inputs or pastes documentation",
               "Selects patient context markers (age, literacy, communication considerations)",
-              "Carebox restructures and simplifies content",
+              "Careboks restructures and simplifies content",
               "Clinician reviews and approves",
               "Output provided to patient (paper or digital)"
             ].map((step, i) => (
@@ -319,7 +319,7 @@ const Landing = () => {
         <div className="container mx-auto max-w-3xl text-center">
           <h3 className="text-3xl font-bold text-foreground mb-6">Partner With Us</h3>
           <p className="text-lg text-muted-foreground mb-8">
-            We are currently collaborating with clinical teams to refine Carebox through real-world use.
+            We are currently collaborating with clinical teams to refine Careboks through real-world use.
             Join our pilot program to help shape the standard of clear patient communication.
           </p>
           <Button size="lg" onClick={() => navigate("/auth")}>
@@ -332,7 +332,7 @@ const Landing = () => {
       {/* Footer */}
       <footer className="border-t border-border py-8 px-6">
         <div className="container mx-auto text-center text-sm text-muted-foreground">
-          <p>© 2025 Carebox. Supporting clinicians in delivering clear, patient-centered communication.</p>
+          <p>© 2025 Careboks. Supporting clinicians in delivering clear, patient-centered communication.</p>
         </div>
       </footer>
     </div>
